@@ -1,0 +1,100 @@
+body{
+    text-align: center;
+    margin: 0;
+    user-select: none;
+    -webkit-user-select: none;
+    margin: 0;
+}
+.btn{
+    height:200px;
+    width:200px;
+    border-radius: 20%;
+    margin: 3rem;
+}
+.btn-container{
+    display: flex;
+    justify-content: center;
+}
+.yellow{
+    background-color: #f99b45;
+}
+.red{
+    background-color: #d95980;
+}
+.purple{
+    background-color: #819ff9;
+}
+.green{
+    background-color: #63aac0;
+}
+.flash{
+    background-color: white;
+}
+.userflash{
+    background-color: #00ff66;
+}
+.simongame{
+    background-color: #1e1e2f;
+}
+.playhead{
+    color: #FFD700;
+}
+.starthead{
+    color: #FFFFFF;
+}
+.highscore{
+    color: #00FFFF;
+    font-weight: bold;
+}
+
+.homepage{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    height: 100vh;
+    background-color:#1e1e2f;
+}
+.title{
+    font-size: 3rem;
+    font-weight: bold;
+    text-shadow: 0 0 10px rgba(255,215,0,0.5);
+    color: #FFD700;
+}
+.instructions{
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: #E0E0E0;
+}
+.start{
+    color: white;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+@keyframes blink {
+    50% {
+        opacity: 0.4;
+    }
+}
+
+.start {
+    animation: blink 1s infinite;
+}
+.displayoff{
+    display: none;
+}
+.HOME{
+    background-color: #00BCD4;
+    color: white;
+    margin: 0;
+}
+@media(max-width:530px){
+    .btn{
+    height:150px;
+    width:150px;
+    border-radius: 20%;
+    margin-left: 0.5rem;
+    }
+    .btn-container{
+        height: 74vh;
+    }
+}

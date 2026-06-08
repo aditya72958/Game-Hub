@@ -1,0 +1,411 @@
+body{
+    margin: 0;
+    user-select: none;
+    -webkit-user-select: none; 
+}
+.homebackground{
+    display:flex;
+    flex-wrap: wrap;
+    height: 100vh;
+}
+.personcomputerguess{
+    display: flex;
+    flex-wrap: wrap;
+    height: 100vh;
+}
+.homepage{
+    display: flex;
+}
+.computer{
+    height: 70%;
+    width: 50%;
+    background-color:blueviolet;
+}
+.player{
+    height: 70%;
+    width: 50%;
+    background-color: green;
+}
+.results{
+    height: 30%;
+    width: 100%;
+    background-color: aqua;
+}
+.parenttextsme{
+    display: flex;
+    justify-content: center;
+}
+.parentimagesme{
+    display: flex;
+    justify-content: center;
+}
+.imagerobot{
+    height: 100px;
+    width: 100px;
+}
+.textsme{
+    border: 2px solid black;
+    box-shadow: 3px 3px 10px black;
+}
+.guesssme{
+    display: flex;
+}
+.headinputsme{
+    margin: 0px;
+}
+.inputcomp{
+    width: 70px;
+    background-color: palevioletred;
+    border: 2px solid black;
+}
+#inputplayer{
+    width: 70px;
+    background-color: palevioletred;
+    border: 2px solid black;
+}
+.guesslist{
+    display: flex;
+    height: 200px;
+    flex-direction:column;
+    flex-wrap: wrap;
+}
+.submitplayer{
+    margin-left: 5px;
+    background-color:cyan;
+}
+.Pparentupdate{
+    display: flex;
+    justify-content: center;
+}
+.parentupdate{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    height: 124px;
+    width: 600px;
+    background-color:burlywood;
+    box-shadow: 8PX 8PX 20PX black;
+}
+.textupdate{
+    background-color: cadetblue;
+}
+.yournum{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.headyournump{
+    display: flex;
+    justify-content: center;
+}
+.NOTE{
+    color: red;
+}
+.valuesme{
+    display: flex;
+    justify-content: center;
+}
+.updatesme{
+    border: 2px solid black;
+}
+.updatecomp{
+    background-color: blueviolet;
+}
+.updateplayer{
+    background-color: green;
+}
+.buttonhome{
+    margin-top: 5px;
+    margin-left: 5px;
+}
+.mainbtnhome{
+    cursor: pointer;
+    background-color:#1E3A8A;
+    color: azure;
+}
+.retry{
+    margin-top: 5px;
+    margin-right: 5px;
+}
+.retrybtn{
+    cursor: pointer;
+    background-color: #F59E0B; /* Amber */
+    color: white;
+}
+.retrybtn:hover{
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.mainbtnhome:hover{
+    transform: scale(1.05);
+    cursor: pointer;
+}
+/*home page design-----------------------------------------------------------------*/
+.halfspacecomp{
+    background-color: blueviolet;
+    height: 100%;
+    width: 50%;
+    flex: 1;
+}
+.halfspaceplayer{
+    background-color: green;
+    height: 100%;
+    width: 50%;
+    flex: 1;
+}
+.HEADING{
+    display: flex;
+    justify-content: space-around;
+}
+.PARENTHEADINGIMG{
+    display: flex;
+    justify-content: center;
+}
+.HEADINGIMG{
+    height: 300PX;
+    width: 300PX;
+}
+.headhome{
+    height: 70px;
+    width: 500px;
+    position: absolute;
+    z-index: 10;
+    left: 37%;
+    top: 55%;
+    color:rgb(208, 238, 12);
+    text-shadow: 30px 0px 50px #F59E0B;
+    background-color: rgb(40, 3, 3);
+    font-family:  Tahoma, Geneva, Verdana, sans-serif;
+    border-radius: 15px;
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+}
+.parentheadbtn{
+    position: absolute;
+    z-index: 10;
+    left: 47%;
+    top: 70%;
+}
+.headbtn{
+    background-color: #1E3A8A;
+    color: white;
+    border-radius: 8px;
+    padding: 12px 24px;
+    font-weight: bold; 
+}
+.headbtn:hover{
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.optioncp{
+    position: absolute;
+    top: 30%;
+    left: 38%;
+}
+.Poptionimgc{
+    position: absolute;
+    top: 40%;
+    left:20%;
+}
+.optionimgsme{
+    height: 90px;
+    width: 90px;
+    cursor: pointer;
+}
+.Poptionimgp{
+    position: absolute;
+    top: 40%;
+    right:20%;
+}
+.btnoptionp{
+    display: flex;
+    justify-content: center;
+}
+#btnidoptionc{
+    color: blueviolet;
+    background-color: black;
+    border-radius: 8px;
+    padding: 8px 8px;
+    font-weight: bold; 
+}
+#btnidoptionp{
+    color: green;
+    background-color: black;   
+    border-radius: 8px;
+    padding: 10px 10px;
+    font-weight: bold; 
+}
+#btnidoptionc:hover{
+    transform: scale(1.05);
+    cursor: pointer;
+}
+#btnidoptionp:hover{
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.optionimgsme:hover{
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.rulesgame{
+    width: 35%;
+    color: rgba(246, 165, 3, 0.897);
+    border: solid black;
+    font-weight:  bold;
+    background-color: black;
+    position: absolute;
+    top: 70%;
+    border-radius: 50px;
+}
+.displayoff{
+    display: none;
+}
+@media(max-width:1160px){
+    .headhome{
+        left: 30%;
+    }
+    .rulesgame{
+        width: 30%;
+    }
+    .optioncp{
+        left: 30%;
+    }
+    .parentheadbtn{
+        left: 46%;
+    }
+}
+@media (max-width:850px) {
+    .headhome{
+        top: 40%;
+        left: 23%;
+        font-size:medium;
+        width: 400px;
+    }
+    .parentheadbtn{
+        top: 54%;
+        left: 44%;
+    }
+    .optioncp{
+        left: 25%;
+    }
+    .HEADINGIMG{
+    height: 200PX;
+    width: 200PX;
+    }
+    .rulesgame{
+        top: 65%;
+        width: 60%;
+        left: 20%;
+    }
+}
+@media (max-width:700px) {
+    .headhome{
+        top: 40%;
+        left: 18%;
+    }
+    .parentheadbtn{
+        top: 54%;
+        left: 42%;
+    }
+    .optioncp{
+        left: 20%;
+    }
+    .HEADINGIMG{
+    height: 170PX;
+    width: 170PX;
+    }
+    .rulesgame{
+        top: 65%;
+        width: 60%;
+        left: 20%;
+
+    }
+    .NOTE{
+        margin: 0px;
+    }
+}
+@media (max-width:560px) {
+    .headhome{
+        width: 400px;
+        top: 30%;
+        left: 18%;
+        width: 300px;
+        height: 50px;
+        font-size: small;
+    }
+    .parentheadbtn{
+        top: 42%;
+        left: 41%;
+    }
+    .optioncp{
+        left: 10%;
+        top: 25%;
+        font-size:small;
+    }
+    .HEADINGIMG{
+    height: 120PX;
+    width: 120PX;
+    }
+    .rulesgame{
+        top: 55%;
+        width: 60%;
+        left: 20%;
+
+    }
+    .texthead{
+        font-size: small;
+    }
+    .headinputsme{
+    margin: 0px;
+    font-size: small;
+    }
+    .inputcomp{
+    width: 40px;
+    height: 20px;
+    }
+    #inputplayer{
+    width: 50px;
+    height: 15px;
+    }
+    .submitplayer{
+    margin-left: 0px;
+    height: 20px;
+    width: 70px;
+    font-size: small;
+    }
+}
+@media (max-width:435px) {
+    .headhome{
+        width: 400px;
+        top: 24%;
+        left: 22%;
+        width: 200px;
+        height: 30px;
+        font-size:xx-small;
+    }
+    .parentheadbtn{
+        top: 35%;
+        left: 37%;
+    }
+    .optioncp{
+        left: 10%;
+    }
+    .HEADINGIMG{
+    height: 80PX;
+    width: 80PX;
+    }
+    .rulesgame{
+        top: 55%;
+        width: 60%;
+        left: 20%;
+    }
+    .texthead{
+        font-size: small;
+    }
+    .textsme{
+        font-size: medium;
+        height: 20px;
+        width: 120px;
+    }
+}

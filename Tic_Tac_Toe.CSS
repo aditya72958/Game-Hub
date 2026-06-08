@@ -1,0 +1,303 @@
+* {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body {
+    height: 100%;
+    margin: 0;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+.tic {
+    background-color: #0F172A;
+    min-height: 100vh;
+    width: 100%;
+}
+
+.arrowtic {
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 40px 0px 40px;
+    margin: 0px;
+    height: 200px;
+}
+
+.Xarrowparent {
+    font-size: 50px;
+}
+
+.Oarrowparent {
+    font-size: 50px;
+}
+
+.Xarrow {
+    color: #22C55E;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+.Oarrow {
+    color: #EF4444;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+.HEADTIC {
+    display: inline-block;
+    border-radius: 15px;
+    color: black;
+    background-color: gray;
+    user-select: none;
+    -webkit-user-select: none;
+    box-shadow: 2px -2px 5px gray;
+}
+
+.square {
+    height: 100px;
+    width: 100px;
+    background-color: #1E293B;
+    border: 3px solid black;
+    cursor: pointer;
+    user-select: none;
+    -webkit-user-select: none;
+    overflow: hidden;
+}
+
+.upper {
+    display: flex;
+    justify-content: center;
+}
+
+.center {
+    display: flex;
+    justify-content: center;
+}
+
+.lower {
+    display: flex;
+    justify-content: center;
+    /* padding: 0px 0px 200px 0px; */
+}
+
+.choose {
+    display: flex;
+    justify-content: center;
+    font-size: 150px;
+    position: relative;
+    bottom: 175%;
+}
+
+.footerhead {
+    display: flex;
+    justify-content: center;
+}
+
+.win {
+    color: #22C55E;
+}
+
+.lose {
+    color: #EF4444;
+}
+
+.draw {
+    color: whitesmoke;
+}
+
+.btn1parent {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+.btn1 {
+    height: 70px;
+    width: 90px;
+    font-size: 15px;
+    color: rgb(249, 254, 254);
+    background-color: rgb(8, 197, 249);
+    border: 3px solid black;
+    border-radius: 20px;
+}
+
+.startparent {
+    display: flex;
+    justify-content: center;
+}
+
+.start {
+    height: 60px;
+    width: 80px;
+    color: rgb(4, 0, 0);
+    background-color: #38BDF8;
+    cursor: pointer;
+    user-select: none;
+    -webkit-user-select: none;
+    transition: 0.4s;
+    box-shadow: 5px 5px 10px black;
+    border-radius: 15px;
+}
+
+.start:hover {
+    height: 63px;
+    width: 82px;
+    font-size: 15px;
+}
+
+.btn1:hover {
+    height: 73px;
+    width: 93px;
+    font-size: 15px;
+}
+
+/* .Xarrow{
+    animation-name: movement;
+    animation-duration: 2s;
+    animation-timing-function: ease-in;
+} */
+.arrow:hover {
+    animation-name: movement;
+    animation-duration: 1s;
+    animation-timing-function: ease-in;
+    animation-iteration-count: infinite;
+    animation-delay: 0;
+}
+
+@keyframes movement {
+    5% {
+        position: relative;
+        left: 5px;
+    }
+
+    25% {
+        position: relative;
+        left: 20px;
+    }
+
+    50% {
+        position: relative;
+        left: 0px;
+    }
+
+    75% {
+        position: relative;
+        left: -20px;
+    }
+
+    100% {
+        position: relative;
+        left: 0px;
+    }
+}
+.iconheadparent{
+    display: flex;
+    justify-content: center;
+}
+.iconhead{
+    color:#09f3e3;
+}
+.iconchoose{
+    display: flex;
+    justify-content:space-around;
+}
+.iconO{
+    height: 50px;
+    width: 70px;
+    background-color: #EF4444;
+    cursor: pointer;
+}
+.iconX{
+    height: 50px;
+    width: 70px;
+    background-color:#22C55E;
+    cursor: pointer;
+}
+.iconO:hover{
+    height: 55px;
+    width: 75px;
+    font-size: 15px;
+}
+.iconX:hover{
+    height: 55px;
+    width: 75px;
+    font-size: 15px;
+}
+.headinstruction{
+    color: #22C55E;
+    margin: 0px;
+    padding: 0px;
+    height: 30px;
+    width: 250px;
+}
+.instruction{
+    color: #d1d5dbb7;
+    width: 400px;
+}
+
+.startfall {
+    animation-name: fallanimation;
+    animation-duration: 3s;
+    animation-timing-function: ease-in-out;
+    animation-delay: 0;
+    animation-iteration-count: 2;
+    animation-direction: alternate;
+}
+
+@keyframes fallanimation {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(500px);
+    }
+}
+
+.greencross {
+    color: #22C55E;
+}
+
+.redcircle {
+    color: #EF4444;
+}
+.Home{
+    display: flex;
+    justify-content: center;
+}
+.btndisplay {
+    display: none;
+}
+.homebtn{
+    background-color: #8B5CF6;
+    color: whitesmoke;
+    cursor: pointer;
+}
+@media(max-width:1180px){
+    .instruction{
+        width: 300px;
+    }
+}
+@media(max-width:975px){
+    .instruction{
+        width: 200px;
+    }
+}
+@media(max-width:770px){
+    .headinstruction{
+        height:300px;
+    }
+    .instruction{
+        height: 100px;
+    }
+}
+@media(max-width:560px){
+    .startfall {
+    animation-name: none;
+}
+}
+@media(max-width:430px){
+    .HEADTIC {
+    box-shadow: 1px -1px 2px gray;
+    font-size:large;
+}
+}
